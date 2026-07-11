@@ -1,0 +1,151 @@
+OrderID,Product,Category,City,CustomerAge,Quantity,Sales,OrderDate
+1,Gel Pens Pack,Stationery,Karachi,19,3,6618,2025-02-27
+2,Laptop Stand,Electronics,Peshawar,24,5,4560,2025-06-01
+3,Running Shoes,Sportswear,Karachi,19,1,1991,2025-03-01
+4,Water Bottle,Sportswear,Multan,19,5,9140,2025-07-03
+5,Gel Pens Pack,Stationery,Peshawar,52,4,8020,2025-04-25
+6,Notebook Set,Stationery,Islamabad,18,2,11838,2025-04-19
+7,Bookshelf,Furniture,Islamabad,27,2,12908,2025-03-28
+8,Bluetooth Speaker,Electronics,Karachi,42,1,3140,2025-03-30
+9,Notebook Set,Stationery,Islamabad,20,4,18368,2025-02-01
+10,Running Shoes,Sportswear,Karachi,53,3,20982,2025-06-10
+11,Notebook Set,Stationery,Islamabad,54,2,11942,2025-01-18
+12,Wireless Mouse,Electronics,Peshawar,32,3,2559,2025-03-01
+13,Wrist Watch,Accessories,Karachi,42,3,11742,2025-06-12
+14,Wrist Watch,Accessories,Islamabad,28,3,9330,2025-02-23
+15,Gel Pens Pack,Stationery,Islamabad,59,1,5190,2025-06-12
+16,Laptop Stand,Electronics,Multan,33,2,7972,2025-04-08
+17,Study Desk,Furniture,Peshawar,53,2,11616,2025-03-25
+18,Wrist Watch,Accessories,Karachi,32,1,6794,2025-03-22
+19,Running Shoes,Sportswear,Islamabad,22,2,15360,2025-05-26
+20,Backpack,Accessories,Islamabad,31,4,13764,2025-06-14
+21,Yoga Mat,Sportswear,Lahore,34,2,4440,2025-07-10
+22,Water Bottle,Sportswear,Multan,34,5,18545,2025-05-30
+23,Running Shoes,Sportswear,Islamabad,32,2,8748,2025-05-07
+24,Bluetooth Speaker,Electronics,Karachi,25,2,10680,2025-02-10
+25,Sunglasses,Accessories,Peshawar,45,5,3600,2025-04-09
+26,Running Shoes,Sportswear,Multan,47,5,11295,2025-05-22
+27,Wrist Watch,Accessories,Karachi,25,5,31755,2025-03-10
+28,Sunglasses,Accessories,Peshawar,39,1,2604,2025-04-22
+29,Laptop Stand,Electronics,Faisalabad,18,3,12900,2025-07-15
+30,Laptop Stand,Electronics,Multan,24,3,21282,2025-06-13
+31,Water Bottle,Sportswear,Multan,30,2,6526,2025-07-15
+32,Laptop Stand,Electronics,Multan,51,1,5106,2025-03-24
+33,Yoga Mat,Sportswear,Karachi,25,3,22194,2025-03-20
+34,Office Chair,Furniture,Karachi,33,5,39785,2025-01-21
+35,Bluetooth Speaker,Electronics,Peshawar,49,1,6430,2025-05-17
+36,Sunglasses,Accessories,Lahore,26,4,31824,2025-05-21
+37,Laptop Stand,Electronics,Islamabad,51,5,18330,2025-02-24
+38,Water Bottle,Sportswear,Peshawar,30,3,10404,2025-06-21
+39,Gel Pens Pack,Stationery,Islamabad,46,5,19490,2025-01-31
+40,Office Chair,Furniture,Lahore,22,3,1116,2025-05-31
+41,Water Bottle,Sportswear,Lahore,55,2,516,2025-01-19
+42,Backpack,Accessories,Peshawar,21,2,1504,2025-01-09
+43,Wrist Watch,Accessories,Islamabad,22,5,10745,2025-03-13
+44,Gel Pens Pack,Stationery,Faisalabad,31,5,6415,2025-07-05
+45,Notebook Set,Stationery,Multan,48,2,13254,2025-05-02
+46,Sunglasses,Accessories,Faisalabad,30,1,994,2025-06-18
+47,Running Shoes,Sportswear,Islamabad,45,4,16100,2025-07-06
+48,Wireless Mouse,Electronics,Peshawar,59,1,696,2025-04-14
+49,Backpack,Accessories,Islamabad,24,2,3538,2025-02-18
+50,Water Bottle,Sportswear,Faisalabad,26,4,6812,2025-03-13
+51,Yoga Mat,Sportswear,Lahore,22,4,27276,2025-05-21
+52,Bluetooth Speaker,Electronics,Karachi,59,5,35240,2025-01-04
+53,Bluetooth Speaker,Electronics,Lahore,28,4,16712,2025-05-04
+54,Office Chair,Furniture,Faisalabad,21,2,6608,2025-01-01
+55,Running Shoes,Sportswear,Islamabad,47,3,10995,2025-06-28
+56,Backpack,Accessories,Multan,60,4,5872,2025-02-18
+57,Study Desk,Furniture,Lahore,21,5,31135,2025-05-19
+58,Wireless Mouse,Electronics,Peshawar,38,1,610,2025-05-30
+59,Yoga Mat,Sportswear,Multan,51,2,1330,2025-05-11
+60,Bluetooth Speaker,Electronics,Lahore,22,5,3780,2025-06-22
+61,Wrist Watch,Accessories,Lahore,43,1,7913,2025-05-26
+62,Office Chair,Furniture,Multan,56,1,5273,2025-01-21
+63,Running Shoes,Sportswear,Peshawar,55,5,22410,2025-03-22
+64,Study Desk,Furniture,Lahore,60,3,6465,2025-03-09
+65,Running Shoes,Sportswear,Lahore,60,3,11835,2025-03-22
+66,Sunglasses,Accessories,Karachi,18,4,21152,2025-05-25
+67,Bluetooth Speaker,Electronics,Karachi,52,2,8688,2025-03-09
+68,Laptop Stand,Electronics,Islamabad,22,2,6454,2025-03-14
+69,Laptop Stand,Electronics,Faisalabad,52,3,15630,2025-06-17
+70,Water Bottle,Sportswear,Karachi,60,5,13260,2025-06-19
+71,Bluetooth Speaker,Electronics,Lahore,34,1,7488,2025-01-28
+72,Backpack,Accessories,Multan,27,3,7524,2025-06-04
+73,Office Chair,Furniture,Peshawar,39,2,11662,2025-06-12
+74,Wrist Watch,Accessories,Islamabad,50,4,9028,2025-01-14
+75,Bluetooth Speaker,Electronics,Peshawar,45,3,1683,2025-01-01
+76,Bookshelf,Furniture,Lahore,58,3,4569,2025-07-09
+77,Yoga Mat,Sportswear,Multan,45,5,1395,2025-01-29
+78,Bluetooth Speaker,Electronics,Peshawar,27,5,2475,2025-04-05
+79,Notebook Set,Stationery,Multan,27,4,4976,2025-01-11
+80,Study Desk,Furniture,Islamabad,20,3,5760,2025-06-24
+81,Office Chair,Furniture,Peshawar,24,3,19770,2025-05-24
+82,Wrist Watch,Accessories,Faisalabad,57,2,15566,2025-03-02
+83,Wrist Watch,Accessories,Lahore,29,4,1612,2025-02-15
+84,Backpack,Accessories,Islamabad,44,2,4770,2025-02-10
+85,Sunglasses,Accessories,Peshawar,24,4,29376,2025-01-10
+86,Wrist Watch,Accessories,Faisalabad,32,2,13778,2025-04-28
+87,Bookshelf,Furniture,Islamabad,32,2,786,2025-06-18
+88,Office Chair,Furniture,Faisalabad,39,3,21840,2025-01-18
+89,Sunglasses,Accessories,Islamabad,40,5,17370,2025-06-23
+90,Wrist Watch,Accessories,Multan,39,1,1144,2025-03-08
+91,Laptop Stand,Electronics,Multan,34,1,1088,2025-06-02
+92,Running Shoes,Sportswear,Islamabad,38,4,20664,2025-05-11
+93,Bluetooth Speaker,Electronics,Faisalabad,54,2,4572,2025-01-12
+94,Backpack,Accessories,Faisalabad,18,5,38910,2025-05-18
+95,Gel Pens Pack,Stationery,Peshawar,60,2,6366,2025-04-21
+96,Bluetooth Speaker,Electronics,Peshawar,39,5,13855,2025-06-19
+97,Wrist Watch,Accessories,Karachi,37,5,13665,2025-06-20
+98,Running Shoes,Sportswear,Islamabad,43,3,14223,2025-02-02
+99,Office Chair,Furniture,Faisalabad,60,4,22992,2025-07-11
+100,Laptop Stand,Electronics,Multan,54,3,10578,2025-05-21
+101,Wrist Watch,Accessories,Karachi,37,3,5763,2025-04-21
+102,Sunglasses,Accessories,Multan,56,3,12027,2025-04-24
+103,Yoga Mat,Sportswear,Peshawar,31,5,20380,2025-07-08
+104,Laptop Stand,Electronics,Peshawar,23,3,13266,2025-06-19
+105,Gel Pens Pack,Stationery,Multan,39,1,6904,2025-07-12
+106,Office Chair,Furniture,Peshawar,37,2,13614,2025-02-20
+107,Laptop Stand,Electronics,Karachi,20,2,8184,2025-06-06
+108,Wrist Watch,Accessories,Karachi,47,4,29836,2025-06-11
+109,Notebook Set,Stationery,Lahore,42,4,13892,2025-03-04
+110,Laptop Stand,Electronics,Peshawar,18,1,6576,2025-04-19
+111,Office Chair,Furniture,Lahore,51,4,2444,2025-05-23
+112,Office Chair,Furniture,Karachi,47,2,13530,2025-04-29
+113,Gel Pens Pack,Stationery,Multan,53,5,13995,2025-07-13
+114,Yoga Mat,Sportswear,Multan,50,4,28016,2025-05-21
+115,Yoga Mat,Sportswear,Lahore,48,4,9292,2025-07-12
+116,Office Chair,Furniture,Peshawar,35,5,20845,2025-06-10
+117,Office Chair,Furniture,Islamabad,46,1,6045,2025-03-15
+118,Office Chair,Furniture,Islamabad,39,3,22545,2025-05-19
+119,Bluetooth Speaker,Electronics,Lahore,27,2,6674,2025-06-27
+120,Laptop Stand,Electronics,Peshawar,31,1,3598,2025-04-15
+121,Bookshelf,Furniture,Multan,47,4,2840,2025-02-22
+122,Wrist Watch,Accessories,Faisalabad,42,5,39750,2025-06-28
+123,Wireless Mouse,Electronics,Multan,42,4,992,2025-04-01
+124,Study Desk,Furniture,Faisalabad,44,5,31615,2025-07-08
+125,Water Bottle,Sportswear,Multan,32,4,7988,2025-03-11
+126,Running Shoes,Sportswear,Faisalabad,19,4,11812,2025-06-21
+127,Gel Pens Pack,Stationery,Faisalabad,28,4,30928,2025-02-02
+128,Notebook Set,Stationery,Multan,19,4,20192,2025-05-25
+129,Gel Pens Pack,Stationery,Karachi,23,4,5244,2025-04-29
+130,Laptop Stand,Electronics,Karachi,34,4,11524,2025-02-24
+131,Yoga Mat,Sportswear,Islamabad,39,4,9916,2025-07-12
+132,Wrist Watch,Accessories,Faisalabad,34,1,4052,2025-01-05
+133,Backpack,Accessories,Multan,21,3,6108,2025-06-16
+134,Bluetooth Speaker,Electronics,Peshawar,20,1,7979,2025-03-05
+135,Office Chair,Furniture,Karachi,57,2,4308,2025-02-02
+136,Yoga Mat,Sportswear,Peshawar,25,5,39820,2025-02-25
+137,Yoga Mat,Sportswear,Peshawar,34,3,4722,2025-06-05
+138,Notebook Set,Stationery,Peshawar,25,2,5496,2025-01-28
+139,Notebook Set,Stationery,Karachi,37,5,28740,2025-04-07
+140,Running Shoes,Sportswear,Peshawar,30,1,5050,2025-06-26
+141,Wrist Watch,Accessories,Peshawar,33,1,5911,2025-07-17
+142,Study Desk,Furniture,Peshawar,56,1,6722,2025-05-25
+143,Sunglasses,Accessories,Karachi,40,5,18545,2025-06-19
+144,Bookshelf,Furniture,Karachi,50,3,909,2025-04-18
+145,Wrist Watch,Accessories,Faisalabad,24,4,12668,2025-06-12
+146,Wrist Watch,Accessories,Faisalabad,27,4,6568,2025-07-07
+147,Water Bottle,Sportswear,Peshawar,35,5,34100,2025-05-18
+148,Sunglasses,Accessories,Faisalabad,47,4,27856,2025-07-07
+149,Notebook Set,Stationery,Islamabad,38,2,14010,2025-01-23
+150,Study Desk,Furniture,Faisalabad,33,4,19472,2025-06-06

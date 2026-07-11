@@ -1,0 +1,5 @@
+pandas
+matplotlib
+python-decouple
+openai
+openai-agents
